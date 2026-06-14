@@ -1,0 +1,11 @@
+Al enviar una petición POST hacia la ruta http://localhost:3000/registro utilizando las herramientas Postman o Thunder Client con el formato JSON correspondiente, el servidor procesa la información y devuelve una respuesta estructurada en formato JSON con un código de estado de éxito (200 OK).
+
+La respuesta exacta devuelta por el servidor es:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Explicación: El servidor utiliza el middleware `express.json()` para capturar las propiedades "nombre" y "mensaje" que viajan de forma oculta dentro del cuerpo de la petición (req.body). Posteriormente, intercepta estos valores y los retorna directamente al cliente dentro de un nuevo objeto para confirmar que la recepción de los datos fue exitosa.
